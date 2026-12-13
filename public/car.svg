@@ -1,0 +1,14 @@
+<svg viewBox="0 0 530 170" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="paint" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".37" stop-color="#a5b7c0"/><stop offset=".46" stop-color="#f6ffff"/><stop offset=".57" stop-color="#9dabba"/><stop offset=".88" stop-color="#566673"/><stop offset="1" stop-color="#d9e3e8"/></linearGradient>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#7e959e"/><stop offset=".55" stop-color="#162e3d"/><stop offset="1" stop-color="#324b58"/></linearGradient>
+<g id="wheel"><circle r="39" fill="#101720"/><circle r="28" fill="#55636b" stroke="#c7d3d9" stroke-width="3"/><path d="M-26 0H26M0-26V26M-19-19L19 19M19-19L-19 19" stroke="url(#paint)" stroke-width="6"/><circle r="8" fill="#203441" stroke="#dae7ec"/></g>
+</defs>
+<ellipse cx="265" cy="151" rx="250" ry="10" opacity=".26"/>
+<path fill="url(#paint)" d="M15 86L17 59L85 51Q153 9 194 8Q260 3 298 14Q327 22 386 58Q476 66 501 87L514 112L510 131L459 137Q469 70 416 70Q371 70 373 137H145Q149 70 101 70Q52 70 58 136L14 127L7 104Z"/>
+<path fill="url(#glass)" stroke="#c2d4dd" stroke-width="3" d="M104 53Q151 17 199 15L226 15L224 55ZM237 15Q285 11 310 25L367 58L246 55Z"/>
+<path stroke="#334650" fill="none" d="M148 54L141 70L161 125H357L366 88L360 58M234 56L240 125M160 117L355 112"/>
+<path stroke="#edf9ff" stroke-width="3" d="M158 65H181M260 66H282M155 120L352 117"/>
+<path fill="#e85554" d="M15 65L73 64L54 79L15 76Z"/><path fill="#fff" d="M451 76L496 84L508 97L473 92Z"/>
+<path fill="#23313c" d="M477 110L513 104L512 121H492Z"/><use href="#wheel" x="101" y="114"/><use href="#wheel" x="416" y="114"/>
+</svg>
